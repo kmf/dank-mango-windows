@@ -1,0 +1,18 @@
+{
+    "id": "mangoWindows",
+    "name": "Mango Windows",
+    "description": "List and switch to open MangoWC windows from the launcher",
+    "version": "1.0.0",
+    "author": "kmf; based on DankNiriWindows by Bruno Cesar Rocha",
+    "icon": "tab",
+    "type": "launcher",
+    "capabilities": ["launcher"],
+    "component": "./MangoWindowsLauncher.qml",
+    "settings": "./MangoWindowsSettings.qml",
+    "trigger": "!",
+    "requires_dms": ">=1.5.1",
+    "permissions": [
+        "settings_read",
+        "settings_write"
+    ]
+}

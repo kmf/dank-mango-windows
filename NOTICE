@@ -1,0 +1,11 @@
+DankMangoWindows
+
+Copyright (C) 2026 Karl Fischer
+
+This project is based on DankNiriWindows by Bruno Cesar Rocha:
+https://github.com/rochacbruno/DankNiriWindows
+
+It was modified in 2026 to replace the Niri integration with MangoWC's
+JSON IPC as exposed by DankMaterialShell's MangoService. The modified
+project is distributed under the GNU Affero General Public License v3.0;
+see LICENSE.
